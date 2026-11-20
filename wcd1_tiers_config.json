@@ -1,0 +1,16 @@
+{
+  "allowed_tiers": [
+    "27164484",
+    "28322167"
+  ],
+  "_tier_reference": {
+    "27164484": "Dare Immortal",
+    "28322167": "Dare Immortal (same tier, id on the creator account)"
+  },
+  "version_access": {
+    "0.1": [
+      "27164484",
+      "28322167"
+    ]
+  }
+}
